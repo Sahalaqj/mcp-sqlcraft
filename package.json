@@ -1,0 +1,38 @@
+{
+  "name": "mcp-sqlcraft",
+  "version": "0.2.1",
+  "description": "中文自然语言转 SQL 的 MCP server —— 零网络请求、纯本地规则,支持 MySQL / PostgreSQL / SQLite / SQL Server / Oracle / ClickHouse 六种方言",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sql",
+    "natural-language",
+    "chinese",
+    "nl2sql",
+    "text-to-sql",
+    "claude"
+  ],
+  "main": "index.js",
+  "bin": {
+    "mcp-sqlcraft": "index.js"
+  },
+  "files": [
+    "index.js",
+    "explain.js",
+    "engine.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/e2e.cjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.Sahalaqj/mcp-sqlcraft"
+}
